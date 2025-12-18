@@ -1,0 +1,22 @@
+[
+  {
+    "trend": "#AIinHealthcare",
+    "category": "Technology/Medical",
+    "volume": "120K tweets"
+  },
+  {
+    "trend": "#MondayMotivation",
+    "category": "General",
+    "volume": "500K tweets"
+  },
+  {
+    "trend": "Latest Celebrity Gossip",
+    "category": "Entertainment",
+    "volume": "3M tweets"
+  },
+  {
+    "trend": "Open Source Models",
+    "category": "Technology/Developer",
+    "volume": "80K tweets"
+  }
+]
